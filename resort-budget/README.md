@@ -1,8 +1,8 @@
 # Livingston Farm resort development budget (takeoff workbook)
 
-Current: **Gen 4.7, Dec 20, 2026** (`Livingston-Farm_Resort_Budget_Gen4.7_lock-v1.9.8-sync_2026-12-20.xlsx`).
+Current: **Gen 4.8, Dec 20, 2026** (`Livingston-Farm_Resort_Budget_Gen4.8_lock-v1.9.9-sync_2026-12-20.xlsx`).
 
-- Gen 4.7 syncs lock v1.9.8: dense buffer continued along the 25 Hoag edge (+32 evergreens, +29 shrubs), tall ornamental grasses (2,011 #1), the Aux Inn pond-side covered patio (887 SF bluestone) under an oak balcony (689 SF, outside the 100 ft pond setback) with 7 lift-slide doors, and the lay-by stair / ramp landings. Sitework +$109k; TDC +$475k on Gen 4.6.
+- Gen 4.8 syncs lock v1.9.8: dense buffer continued along the 25 Hoag edge (+32 evergreens, +29 shrubs), tall ornamental grasses (2,011 #1), the Aux Inn pond-side covered patio (887 SF bluestone) under an oak balcony (689 SF, outside the 100 ft pond setback) with 7 lift-slide doors, and the lay-by stair / ramp landings. Sitework +$109k; TDC +$475k on Gen 4.6.
 
 - Gen 4.6 syncs the lock v1.9.7 site changes (owner viewer review): evergreens 643, shade trees 89, Pond E tall grasses and cabin-road curve meadow (1,189 plants), market garden plot paths +208 LF, two zebra crosswalks, field-drive trim at the moved amphitheater; farm stand line text matches the final A215 shed roof. Sitework +$33k; TDC +$44k.
 
