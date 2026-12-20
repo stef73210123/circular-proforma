@@ -2,7 +2,7 @@
 
 Current: **Gen 4.7, Dec 20, 2026** (`Livingston-Farm_Resort_Budget_Gen4.7_lock-v1.9.8-sync_2026-12-20.xlsx`).
 
-- Gen 4.7 syncs lock v1.9.8: dense buffer continued along the 25 Hoag edge (+32 evergreens, +29 shrubs) and tall ornamental grasses (1,974 #1). Sitework +$53k; TDC +$70k.
+- Gen 4.7 syncs lock v1.9.8: dense buffer continued along the 25 Hoag edge (+32 evergreens, +29 shrubs), tall ornamental grasses (1,974 #1), the Aux Inn pond-side covered patio (887 SF bluestone) under an oak balcony (689 SF, outside the 100 ft pond setback) with 7 lift-slide doors, and the lay-by stair / ramp landings. Sitework +$109k; TDC +$475k on Gen 4.6.
 
 - Gen 4.6 syncs the lock v1.9.7 site changes (owner viewer review): evergreens 643, shade trees 89, Pond E tall grasses and cabin-road curve meadow (1,189 plants), market garden plot paths +208 LF, two zebra crosswalks, field-drive trim at the moved amphitheater; farm stand line text matches the final A215 shed roof. Sitework +$33k; TDC +$44k.
 
@@ -13,9 +13,9 @@ Feeds the Google Sheet "Circular Pro Forma 12.2026", tab **Resort Budget Gen3** 
 
 | | Upscale | Upper upscale | Luxury (carried) |
 |---|---|---|---|
-| Workbook all-in TDC | $72.61M | $77.72M | $83.04M |
+| Workbook all-in TDC | $72.94M | $78.08M | $83.44M |
 | Event barn + FF&E | $3.41M | $3.65M | $3.89M |
 
-Pro forma (luxury): TDC $82.85M, yield on cost 12.04%, levered IRR 24.11%.
+Pro forma (luxury): TDC $83.25M, yield on cost 11.98%, levered IRR 23.92%.
 
 Source scripts: `stef73210123/circular`, `eis/budget_work/v2/` (run `make_site_v2 -> make_bld_v2 -> ve_gen3 -> gen35 ... gen47 -> build_site_v2 -> build_bldg_v2`, recalc with LibreOffice). Generation log in that folder's README.
