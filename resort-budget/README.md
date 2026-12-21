@@ -1,7 +1,8 @@
 # Livingston Farm resort development budget (takeoff workbook)
 
-Current: **Gen 5.2c, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.2c_one-suite_2026-12-21.xlsx`).
+Current: **Gen 5.2d, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.2d_site-lock_2026-12-21.xlsx`).
 
+- Gen 5.2d (site plan locked 12-21 05:08Z): breezeway growth out of cabin pads (-4,032 SF) and roofs (-2,912 SF); pods A/B and farm plaza in gridded gravel instead of pavers; suite 16 x 12 patio + 2-car gravel parking; one monument sign (S1); 103 stalls. Sitework -$0.33M. Workbook TDC U/UU/L $72.83M / $77.96M / $83.30M; model luxury TDC $83.19M, yield 11.99%, levered IRR 23.94%.
 - Gen 5.2c (lock v1.9.14 final): ONE suite cabin (cabin 33, on the old residence site). Cabin keys 44, program keys 80. Workbook TDC -$0.98M L vs 5.2b.
 
 - Gen 5.2b (arch r4.11, lock v1.9.14, owner 12-21): the 14 double cabins go back to shared-wall 26 x 25 ft with landings + steps (breezeway, lift-slide doors and view decks dropped; 12 piles each); campground residence removed; three 650 SF 2-BR suite cabins added (factory price assumed equal to the double cabin quote). Cabin keys 46, program keys 82. Workbook TDC -$0.70M L. Site-side patios and pads come from the lock v1.9.14 site generation.
