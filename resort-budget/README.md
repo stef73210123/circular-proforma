@@ -1,6 +1,6 @@
 # Livingston Farm resort development budget (takeoff workbook)
 
-Biochar unit added 12-21 (tab Biochar; see ../biochar/README.md): model luxury TDC $84.86M, yield 11.71%, levered IRR 23.05%.
+Biochar unit added 12-21 (tab Biochar; see ../biochar/README.md): model luxury TDC $84.86M, yield 11.70%, levered IRR 23.03%.
 
 Current: **Gen 5.2d, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.2d_site-lock_2026-12-21.xlsx`).
 
