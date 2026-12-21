@@ -20,14 +20,14 @@ Live in the Google Sheet "Circular Pro Forma 12.2026", new tab **Biochar** (shee
 | Reactor, escalated | 851,657 |
 | Freight, set, commissioning | 60,000 |
 | Drying / bagging shed | 110,000 |
-| Heat link to greenhouse | 202,500 |
+| Heat link to greenhouse (600 LF) | 150,000 |
 | Electrical + controls | 35,000 |
 | Loader | 75,000 |
 | Air permit, stack test, engineering | 50,000 |
-| Contingency 10% | 138,416 |
-| **Gross** | **1,522,573** |
-| USDA REAP grant (25% of eligible, Farm tab rate) | -316,018 |
-| **Net to Budget X158 (Agriculture)** | **1,206,555** |
+| Contingency 10% | 133,166 |
+| **Gross** | **1,464,823** |
+| USDA REAP grant (25% of eligible, Farm tab rate) | -301,581 |
+| **Net to Budget X158 (Agriculture)** | **1,163,242** |
 
 The net capex sits in TDC and is financed like the rest of the project: the USDA B&I senior loan ("Rural TEA senior lender") plus equity. The model's soft-cost, contingency and interest layers take TDC up by $1.67M in total.
 
@@ -41,12 +41,14 @@ The net capex sits in TDC and is financed like the rest of the project: the USDA
 | | Before | After |
 |---|---|---|
 | TDC | $83.19M | $84.86M |
-| Yield on cost | 11.99% | 11.70% |
-| Unlevered IRR | 16.93% | 16.43% |
-| Levered IRR | 23.94% | 23.01% |
-| Equity multiple | 4.29x | 4.11x |
+| Yield on cost | 11.99% | 11.71% |
+| Unlevered IRR | 16.93% | 16.45% |
+| Levered IRR | 23.94% | 23.05% |
+| Equity multiple | 4.29x | 4.12x |
 | Farm NOI 2035 | $144k | $109k (biochar -$35k) |
 
 Biochar 2035: revenue $88k, net opex $122k. Opex is operator 0.75 FTE $70k, maintenance $40k, MRV $14k, insurance/testing $17k and electricity $10k, less $34k of propane avoided.
 
 Sensitivity: year-round at 100% (same staff) gives levered IRR 23.20% and biochar NOI +$49k. Running year-round needs more labor, though, so treat that as an upper bound.
+
+Site (12-21 update): behind (west of) the ag services building, sharing the farm yard; heat loop ~600 LF.
