@@ -1,6 +1,8 @@
 # Livingston Farm resort development budget (takeoff workbook)
 
-Current: **Gen 5.2a, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.2a_arch-r4.10_2026-12-21.xlsx`).
+Current: **Gen 5.2b, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.2b_cabins-r4.11_2026-12-21.xlsx`).
+
+- Gen 5.2b (arch r4.11, lock v1.9.14, owner 12-21): the 14 double cabins go back to shared-wall 26 x 25 ft with landings + steps (breezeway, lift-slide doors and view decks dropped; 12 piles each); campground residence removed; three 650 SF 2-BR suite cabins added (factory price assumed equal to the double cabin quote). Cabin keys 46, program keys 82. Workbook TDC -$0.70M L. Site-side patios and pads come from the lock v1.9.14 site generation.
 
 - Gen 5.2a (arch r4.10, owner plan review 12-21): Main Inn elevator removed (2 stories; every accessible key and public room on the ground floor, BCNYS 1104.4 exc. 2 / ADA 206.2.3 exc. 1, code official to confirm); spa third treatment room in the same 1,736 SF; farm stand widened to 20 x 28.3 ft (567 SF on posts, 823 SF under roof, lock v1.9.14). Workbook TDC -$0.32M L.
 
@@ -18,9 +20,9 @@ Feeds the Google Sheet "Circular Pro Forma 12.2026", tab **Resort Budget Gen3** 
 
 | | Upscale | Upper upscale | Luxury (carried) |
 |---|---|---|---|
-| Workbook all-in TDC | $74.61M | $79.91M | $85.43M |
+| Workbook all-in TDC | $74.08M | $79.29M | $84.72M |
 | Event barn + FF&E | $3.41M | $3.65M | $3.89M |
 
-Pro forma (luxury): TDC $85.34M, yield on cost 11.67%, levered IRR 22.92%.
+Pro forma (luxury): TDC $84.64M, yield on cost 11.77%, levered IRR 23.25%.
 
-Source scripts: `stef73210123/circular`, `eis/budget_work/v2/` (run `make_site_v2 -> make_bld_v2 -> ve_gen3 -> gen35 ... gen51 -> gen52a_r410 -> build_site_v2 -> build_bldg_v2`, recalc with LibreOffice). Generation log in that folder's README.
+Source scripts: `stef73210123/circular`, `eis/budget_work/v2/` (run `make_site_v2 -> make_bld_v2 -> ve_gen3 -> gen35 ... gen51 -> gen52a_r410 -> gen52b_v1914 -> build_site_v2 -> build_bldg_v2`, recalc with LibreOffice). Generation log in that folder's README.
