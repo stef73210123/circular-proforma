@@ -10,14 +10,15 @@ Current: **Gen 5.0, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.0_lock-v
 
 - Every building is priced at its A001 r4.1 plan area: Main Inn 11,480, hotel 10,827, Aux Inn 10,620, spa 1,748, barn 7,684, greenhouse 4,027, wash & pack 3,204, root cellar 612.
 - All 29 cabins sit on helical pile ground screws, with a glazed deck door per key.
+- Gen 5.1 (lock v1.9.12, arch r4.8): the 14 duplexes are 33 x 26 ft with an 8 ft open breezeway between the keys (site-built roof, oak deck, posts; 16 piles), lift-slide view doors per duplex key, piped brook 497 LF with 4 bends. Cabins +$1.15M direct-to-all-in at luxury (of which lift-slide doors about $0.45M); workbook TDC +$1.51M L.
 
 Feeds the Google Sheet "Circular Pro Forma 12.2026", tab **Resort Budget Gen3** (tier columns C:E, carried column G -> Budget tab section totals). Tab **Resort Budget Detail** holds the per-building build-up.
 
 | | Upscale | Upper upscale | Luxury (carried) |
 |---|---|---|---|
-| Workbook all-in TDC | $73.67M | $78.84M | $84.23M |
+| Workbook all-in TDC | $74.89M | $80.21M | $85.74M |
 | Event barn + FF&E | $3.41M | $3.65M | $3.89M |
 
-Pro forma (luxury): TDC $84.05M, yield on cost 11.86%, levered IRR 23.53%.
+Pro forma (luxury): TDC $85.66M, yield on cost 11.62%, levered IRR 22.77%.
 
-Source scripts: `stef73210123/circular`, `eis/budget_work/v2/` (run `make_site_v2 -> make_bld_v2 -> ve_gen3 -> gen35 ... gen47 -> build_site_v2 -> build_bldg_v2`, recalc with LibreOffice). Generation log in that folder's README.
+Source scripts: `stef73210123/circular`, `eis/budget_work/v2/` (run `make_site_v2 -> make_bld_v2 -> ve_gen3 -> gen35 ... gen51 -> build_site_v2 -> build_bldg_v2`, recalc with LibreOffice). Generation log in that folder's README.
