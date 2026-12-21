@@ -1,5 +1,7 @@
 # Livingston Farm resort development budget (takeoff workbook)
 
+Biochar unit added 12-21 (tab Biochar; see ../biochar/README.md): model luxury TDC $84.86M, yield 11.70%, levered IRR 23.01%.
+
 Current: **Gen 5.2d, Dec 21, 2026** (`Livingston-Farm_Resort-Budget_Gen5.2d_site-lock_2026-12-21.xlsx`).
 
 - Gen 5.2d (site plan locked 12-21 05:08Z): breezeway growth out of cabin pads (-4,032 SF) and roofs (-2,912 SF); pods A/B and farm plaza in gridded gravel instead of pavers; suite 16 x 12 patio + 2-car gravel parking; one monument sign (S1); 103 stalls. Sitework -$0.33M. Workbook TDC U/UU/L $72.83M / $77.96M / $83.30M; model luxury TDC $83.19M, yield 11.99%, levered IRR 23.94%.
